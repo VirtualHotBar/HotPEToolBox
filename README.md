@@ -47,8 +47,8 @@ HotPE的自编代码基于MIT许可证开源。使用本工具生成的WinPE一�
 ## Thanks
 <p>
   本项目的 AI API 由
-  <a href="https://tokeness.io">
-    Tokeness.io
+  <a href="https://tokeness.cn">
+    Tokeness.cn
   </a>
   赞助提供。
 </p>
